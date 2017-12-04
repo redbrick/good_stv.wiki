@@ -9,14 +9,10 @@ Here is the roadmap for good_stv development, listed by release versions.
 ## 0.2.0
 
 * HTTP API for creating elections and submitting votes.
-* No/very simple authentication in this version.
+* Basic authentication with LDAP.
 * Prevent duplicate votes by recording session IDs?
 
 ## 0.3.0
 
 * Frontend web form for creating elections and submitting votes.
 * Still no/very simple authentication.
-
-## 0.4.0
-
-* Authentication with DCU's API and/or LDAP server.
